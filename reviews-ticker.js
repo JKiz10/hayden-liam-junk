@@ -8,7 +8,7 @@
 (function () {
   var PROFILE = 'https://g.page/r/CUoEnjQdISJpEBM';
   var RATING = '4.9';
-  var COUNT = 31; /* read from the Google listing 2026-11-04 */
+  var COUNT = 45; /* read from the Google listing 2026-12-10 */
   /* All 31 read 2026-11-04; the full list and the ones left out on purpose
      (owner and family accounts, the 1-star, "same day" and price-superlative
      quotes) are in the H&L folder: Google Reviews Snapshot 2026-11-04.md. */
